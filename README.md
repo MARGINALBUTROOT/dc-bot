@@ -189,6 +189,6 @@ MIT License.
 <div align="center">
 
 **Built by [_rootx_](https://github.com/MARGINALBUTROOT)**  
-[GitHub](https://github.com/MARGINALBUTROOT) · [Website](https://www.thisrootx.online/)
+[GitHub](https://github.com/MARGINALBUTROOT)
 
 </div>
